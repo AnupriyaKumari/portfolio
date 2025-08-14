@@ -123,7 +123,7 @@ export const SkillsInfo = [
     {
       id: 1,
       img: davLogo,
-      school: "DAV Public School Govardhan, NTPC Kahalgaon",
+      school: "DAV Public School, NTPC Kahalgaon",
       date: "Aug 2017 - March 2019",
       grade: "79%",
       desc: "I completed my class 12 education from DAV Public School, NTPC Kahalgaon, under the CBSE board. , where I studied Physics, Chemistry, and Mathematics (PCM).",
@@ -132,10 +132,10 @@ export const SkillsInfo = [
     {
       id: 2,
       img: davLogo,
-      school: "DAV Public School Govardhan, NTPC Kahalgaon",
+      school: "DAV Public School , NTPC Kahalgaon",
       date: "Apr 2005 - March 2017",
       grade: "10 CGPA",
-      desc: "I completed my class 10 education from DAV Public School, NTPC Kahalgaon, under the CBSE board.",
+      desc: "I completed my nursery to class 10 education from DAV Public School, NTPC Kahalgaon, under the CBSE board.",
       degree: "CBSE(X)",
     },
   ];
@@ -143,52 +143,42 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 0,
-      title: "GitHub Profile Detective",
+      title: "Blogging Back-end Application",
       description:
-        "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information. Simply enter a GitHub username, and the app fetches comprehensive data, including profile stats, repositories, followers, and contributions. The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
+        "I developed a Blogging Backend Application, focusing on creating a secure and scalable REST API for content management. The application enables users to create, update, and delete blog posts with category assignments, as well as manage their own authored content. I implemented comment management features, allowing users to add, edit, remove, and view comments, along with pagination, search, and sorting functionalities for efficient data retrieval. Role-based access control was established using JWT-based authentication and authorization, ensuring secure separation between admin and standard user functionalities. The project was thoroughly tested using JUnit and Mockito, achieving over 90% code coverage, which significantly improved reliability and reduced potential defects.",
       //image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
+      tags: ["Spring Boot", "Spring Security", "Hibernate", "MySQL", "Postman"],
+      github: "https://github.com/AnupriyaKumari/TechBlog",
+      // webapp: "",
     },
     {
       id: 1,
-      title: "Movie Recommendation App",
+      title: "News Reading App",
       description:
-        "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
+        "I developed a News Reading Web Application using React, JavaScript, HTML, and CSS that dynamically fetches the latest news articles from a third-party API. The application includes pagination, sorting, and category-based search to enhance the user experience. This project demonstrates integration of external APIs, state management in React, and implementation of efficient client-side filtering and rendering techniques.",
       //image: movierecLogo,
       tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/Movie-Recommendation-App",
-      webapp: "https://movie-recommendation-app-jet.vercel.app/",
+      github: "https://github.com/AnupriyaKumari/News-Hunt-App",
+      webapp: "",
     },
     {
       id: 2,
-      title: "Task Reminder Chrome Extension Tool",
+      title: "Snake Game",
       description:
-        "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
+        "I developed a classic Snake Game using JavaScript, HTML, and CSS, implementing real-time movement, collision detection, and score tracking. The game allows users to control the snake’s direction via keyboard inputs, with the snake growing in length upon eating food and the game ending on collision with boundaries or itself. The design features smooth animations and responsive rendering, ensuring an engaging user experience across devices. This project strengthened my skills in DOM manipulation, event handling, and game logic implementation.",
       //image: taskremLogo,
-      tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
-      github: "https://github.com/codingmastr/Task-Reminder-Tool",
-      webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
+      tags: ["JavaScript", "HTML", "CSS"],
+      github: "https://github.com/AnupriyaKumari/TheSnakeGame",
+      webapp: "",
     },
     {
       id: 3,
-      title: "Image Search App",
+      title: "To-Do List App",
       description:
-        "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
+        "I built a React-based To-Do Application demonstrating complete CRUD functionality (Create, Read, Update, Delete) for task management. The app allows users to add tasks, mark them as complete, edit existing entries, and delete tasks in real time, leveraging React state management and component-based architecture. Styled using CSS for a clean, responsive UI, the project highlights my understanding of React hooks, event handling, and dynamic rendering.",
       //image: imagesearchLogo,
-      tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Search-App",
-      webapp: "https://imagsearch.netlify.app/",
-    },
-    {
-      id: 4,
-      title: "Image Background Remover",
-      description:
-        "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
-      //image: removebgLogo,
-      tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Background-Remover",
-      webapp: "https://removeyourbg.netlify.app/",
+      tags: ["React JS", "CSS", "Javascript"],
+      github: "https://github.com/AnupriyaKumari/ToDo-App",
+      webapp: "",
     },
   ];  
